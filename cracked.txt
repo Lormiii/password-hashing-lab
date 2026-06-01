@@ -1,0 +1,5 @@
+?:password123
+?:Password
+?:Password123
+
+3 password hashes cracked, 0 left
